@@ -5,6 +5,7 @@ Yet another .NET-like LINQ library that supports lazy evaluation (or evaluation 
 The Relinx library implements almost all .NET LINQ methods. Some of them are lazy and some of them are not.
 Also, the library contains a couple of methods that are not standard LINQ methods.
 Source code contains doxygen blocks. So, some documentation can be generated using doxygen.
+**Important notes:** The library uses C++14 standard intensively. It was developed and successfully tested using MinGW / GCC 5.0.3, Clang 3.9.0 and MSVC++ 2015 (although, MSVC++ 2015 has some issues compiling unit tests related to lambdas).
 
 **The mapping of the .NET LINQ methods to Relinx methods:**
 
