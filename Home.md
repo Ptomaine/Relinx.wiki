@@ -1,6 +1,6 @@
 # Welcome to the Relinx wiki!
 
-Yet another .NET-like LINQ library that supports lazy evluation (or evaluation on demand).
+Yet another .NET-like LINQ library that supports lazy evaluation (or evaluation on demand).
 The Relinx library implements almost all .NET LINQ methods. Some of them are lazy and some of them are not.
 Also, the library contains a couple of methods that are not standard LINQ methods.
 Source code contains doxygen blocks. So, some documentation can be generated using doxygen.
