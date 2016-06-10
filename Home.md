@@ -1,5 +1,5 @@
 # Welcome to the Relinx wiki!
-![Relinx Logo](https://github.com/Ptomaine/Relinx/blob/master/media/relinx.png)
+![Relinx Logo](https://github.com/Ptomaine/Relinx/raw/master/media/relinx.png)
 
 Yet another .NET-like LINQ library that supports lazy evaluation (or evaluation on demand).
 The Relinx library implements almost all .NET LINQ methods. Some of them are lazy and some of them are not.
