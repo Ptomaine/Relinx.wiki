@@ -66,3 +66,5 @@ Source code contains doxygen blocks. So, some documentation can be generated usi
      Union               -> union_with
      Where               -> where, where_i
      Zip                 -> zip
+
+There is a mirror on CodePlex [here](https://relinx.codeplex.com/) ([https://relinx.codeplex.com/](https://relinx.codeplex.com/))
